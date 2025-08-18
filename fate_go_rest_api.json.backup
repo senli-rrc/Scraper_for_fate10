@@ -1,0 +1,1818 @@
+{
+  "api_info": {
+    "name": "Fate/Grand Order 10th Anniversary API",
+    "version": "1.0.0",
+    "description": "REST API for FGO 10th Anniversary resources",
+    "base_url": "https://api.fate10th.example.com",
+    "generated_at": "2025-08-16T22:30:55.161215",
+    "data_source": "https://10th.fate-go.jp/"
+  },
+  "endpoints": {
+    "characters": {
+      "get_all": "GET /api/v1/characters",
+      "get_by_id": "GET /api/v1/characters/{character_id}",
+      "get_by_region": "GET /api/v1/regions/{region_id}/characters",
+      "search": "GET /api/v1/characters/search?q={query}"
+    },
+    "resources": {
+      "audio": "GET /api/v1/resources/audio",
+      "images": "GET /api/v1/resources/images",
+      "download": "GET /api/v1/download/{resource_id}"
+    },
+    "regions": {
+      "get_all": "GET /api/v1/regions",
+      "get_by_id": "GET /api/v1/regions/{region_id}"
+    }
+  },
+  "data": {
+    "characters": [
+      {
+        "id": "char_001",
+        "name": "マシュ・キリエライト",
+        "dialogue": "「行きましょう、先輩。この空の向こう側まで！」",
+        "region": "keyvisual",
+        "area": "ph_thumb.webp",
+        "area_jp": "ph_thumb.webp",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/keyvisual/ph_thumb.webp",
+          "audio_files": [],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/keyvisual/ph_thumb.webp/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 0,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_002",
+        "name": "ヘラクレス",
+        "dialogue": "「■■！！■■■■ーーー！」",
+        "region": "kanto",
+        "area": "ibaraki",
+        "area_jp": "茨城",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/voice_1_cn4578ig.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_003",
+        "name": "ロムルス＝クィリヌス",
+        "dialogue": "「ローマ！バンジーなるもの、これもまたローマである！」",
+        "region": "kanto",
+        "area": "ibaraki",
+        "area_jp": "茨城",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/voice_2_ojcy3mwz.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_004",
+        "name": "蘭陵王",
+        "dialogue": "「これが太平の世に生きる人々の営みか。マスターもここは一休み、いかがですか？」",
+        "region": "kanto",
+        "area": "tochigi",
+        "area_jp": "栃木",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/voice_1_h127fvux.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_005",
+        "name": "アントニオ・サリエリ",
+        "dialogue": "「過去の面影……シネマの街ならば、仮面は要るまいな」",
+        "region": "kanto",
+        "area": "tochigi",
+        "area_jp": "栃木",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/voice_2_b1eymfcj.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_006",
+        "name": "子ギル",
+        "dialogue": "「温泉とは素晴らしいですね。人を幸せにする宝、そう思います！」",
+        "region": "kanto",
+        "area": "gunma",
+        "area_jp": "群馬",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/voice_1_m6ubjur2.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_007",
+        "name": "ラーヴァ／ティアマト",
+        "dialogue": "「ティアマト〜よい母〜ますたぁおいで〜♪」",
+        "region": "kanto",
+        "area": "gunma",
+        "area_jp": "群馬",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/voice_2_7q5nwqwb.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_008",
+        "name": "太公望",
+        "dialogue": "「なるほどなるほど、鯛みくじ。いいですね～これは釣れますよ～」",
+        "region": "kanto",
+        "area": "saitama",
+        "area_jp": "埼玉",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/voice_1_wug0qwrd.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_009",
+        "name": "玄奘三蔵",
+        "dialogue": "「これ、何だか如意棒みたいね…？弟子たちへのお土産にしましょう！」",
+        "region": "kanto",
+        "area": "saitama",
+        "area_jp": "埼玉",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/voice_2_45xbszx0.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_010",
+        "name": "曲亭馬琴",
+        "dialogue": "「なんと海風が心地よい！さあ、犬士たち！マスターのご贔屓、存分に楽しもうぞ！」",
+        "region": "kanto",
+        "area": "chiba",
+        "area_jp": "千葉",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/voice_1_i3eqmtxo.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_011",
+        "name": "ＵＤＫ－バーゲスト",
+        "dialogue": "「いい日和ですわね…（ふぉお！！ボードにお座り！可愛すぎですわ！）」",
+        "region": "kanto",
+        "area": "chiba",
+        "area_jp": "千葉",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/voice_2_kamzawus.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_012",
+        "name": "刑部姫",
+        "dialogue": "「マスターちゃん、次はあっちのお店いくよー！え、張り切りすぎ…？たまにはこういう姫も悪くないでしょ♡」",
+        "region": "kanto",
+        "area": "tokyo",
+        "area_jp": "東京",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/voice_1_766nhabe.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_013",
+        "name": "ジャンヌ・ダルク〔オルタ〕",
+        "dialogue": "「楽しかったでしょう、マスター？」",
+        "region": "kanto",
+        "area": "tokyo",
+        "area_jp": "東京",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/voice_2_poymivji.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_014",
+        "name": "テノチティトラン",
+        "dialogue": "「雨。私たちのランデヴーにぴったりです、ね」",
+        "region": "kanto",
+        "area": "kanagawa",
+        "area_jp": "神奈川",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/voice_1_nmxpit3r.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_015",
+        "name": "テスカトリポカ",
+        "dialogue": "「夜明けか。昇る太陽って奴は艶があるな、マスター」",
+        "region": "kanto",
+        "area": "kanagawa",
+        "area_jp": "神奈川",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/voice_2_26vfy0vw.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_016",
+        "name": "風魔小太郎 &amp;\n耀星のハサン",
+        "dialogue": "「風になるとはこのことですね」「うおおおおおおお！面白いなこれ！」",
+        "region": "kanto",
+        "area": "yamanashi",
+        "area_jp": "山梨",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_1-1_hc70s27g.mp3",
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_1-2_cb6osldu.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 2,
+          "is_dual_character": true
+        }
+      },
+      {
+        "id": "char_017",
+        "name": "果心居士 &amp;\n加藤段蔵",
+        "dialogue": "「皆で、富士見をしマしょうカ？」「富士の御山がこんなにも近くに…」",
+        "region": "kanto",
+        "area": "yamanashi",
+        "area_jp": "山梨",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_2-1_jyb6h7bh.mp3",
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_2-2_ca9sv5ao.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 2,
+          "is_dual_character": true
+        }
+      },
+      {
+        "id": "char_018",
+        "name": "太歳星君",
+        "dialogue": "「火は落ち着くなー。ぽかぽかだし、ぴかぴかだし……スゥ……」",
+        "region": "kanto",
+        "area": "nagano",
+        "area_jp": "長野",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/voice_1_3swac6uh.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_019",
+        "name": "ボイジャー",
+        "dialogue": "「いちばんのほしぞらを、きみに」",
+        "region": "kanto",
+        "area": "nagano",
+        "area_jp": "長野",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/voice_2_f5irz2bc.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_020",
+        "name": "紅閻魔",
+        "dialogue": "「…ぷりぷりでちね…そしてなぜもう浴衣なのでちか？」",
+        "region": "chugoku",
+        "area": "tottori",
+        "area_jp": "鳥取",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/voice_1_2gexboy1.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_021",
+        "name": "闇のコヤンスカヤ",
+        "dialogue": "「はい、あーーーーーーーん♪それはもちろん、（紅ちゃんと）温泉に入るためです♡」",
+        "region": "chugoku",
+        "area": "tottori",
+        "area_jp": "鳥取",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/voice_2_gcxb6qon.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_022",
+        "name": "カーマ",
+        "dialogue": "「マスターさんとここに来られて、私、とっても嬉しいです！ ……なぁんて、クラッと来ました？」",
+        "region": "chugoku",
+        "area": "shimane",
+        "area_jp": "島根",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/voice_1_f45ehjgn.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_023",
+        "name": "ドゥルガー",
+        "dialogue": "「当女神には無駄としか思えない華美な装甲です。それはそれとして、似合ってはいますよね？」",
+        "region": "chugoku",
+        "area": "shimane",
+        "area_jp": "島根",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/voice_2_qov2cply.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_024",
+        "name": "マーリン",
+        "dialogue": "「宙（ソラ）のその先まで見通す科学の千里眼か。人間はどこまで遠くを目指すのだろうね？」",
+        "region": "chugoku",
+        "area": "okayama",
+        "area_jp": "岡山",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/voice_1_i32tmydd.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_025",
+        "name": "レディ・アヴァロン",
+        "dialogue": "「いつまでも咲き続けて欲しい。そう願ってしまうのは、我が儘かな？」",
+        "region": "chugoku",
+        "area": "okayama",
+        "area_jp": "岡山",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/voice_2_gkqj6o5x.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_026",
+        "name": "マンドリカルド",
+        "dialogue": "「あ、お、俺切るっす（うおー！なんだこの状況！？）」",
+        "region": "chugoku",
+        "area": "hiroshima",
+        "area_jp": "広島",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/voice_1_lm9c9vy9.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_027",
+        "name": "ヘクトール",
+        "dialogue": "「おっと、オジサン気が利かなくてごめんね。カルデアはそういう職場じゃないから気遣わなくていいのよ」",
+        "region": "chugoku",
+        "area": "hiroshima",
+        "area_jp": "広島",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/voice_2_6k5o5m2j.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_028",
+        "name": "巌窟王 モンテ・クリスト",
+        "dialogue": "「地の底にも光は届く。───待て、しかして希望せよ」",
+        "region": "chugoku",
+        "area": "yamaguchi",
+        "area_jp": "山口",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/voice_1_rhtta3hj.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_029",
+        "name": "高杉晋作",
+        "dialogue": "「こいつはいい眺めじゃないか。さながら人の力が織りなす光の園ってとこだな」",
+        "region": "chugoku",
+        "area": "yamaguchi",
+        "area_jp": "山口",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/voice_2_b9mhwaml.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_030",
+        "name": "アルトリア・キャスター",
+        "dialogue": "「これって、もしかしなくても『ピクニック』！ マスター、お弁当食べましょう！」",
+        "region": "chugoku",
+        "area": "tokushima",
+        "area_jp": "徳島",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/voice_1_kpaubfw3.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_031",
+        "name": "オベロン",
+        "dialogue": "「ほら、手を出してマスター。今日は妖精の王様とお忍びで冒険、だろ？」",
+        "region": "chugoku",
+        "area": "tokushima",
+        "area_jp": "徳島",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/voice_2_2fr8e62t.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_032",
+        "name": "ヴァン・ゴッホ",
+        "dialogue": "「自然に、芸術に、この島全てに、握手を。さあ、わたしも描かなければ！」",
+        "region": "chugoku",
+        "area": "kagawa",
+        "area_jp": "香川",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/voice_1_9b1t77n4.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_033",
+        "name": "葛飾北斎",
+        "dialogue": "「ずいぶん画狂な島じゃねぇか！ワクワクするなぁ、とと様！？」",
+        "region": "chugoku",
+        "area": "kagawa",
+        "area_jp": "香川",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/voice_2_7idwl8gd.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_034",
+        "name": "エドワード・ティーチ &amp;\nバーソロミュー・ロバーツ",
+        "dialogue": "「このお宝（ぜっけい）を奪うってのは、さすがの海賊でも無粋がすぎるでございますなぁ！」「頬をなでる海風…これは、メカクレの予感…」",
+        "region": "chugoku",
+        "area": "ehime",
+        "area_jp": "愛媛",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/voice_1-2_e679mt9f.mp3",
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/voice_1-1_5qnse1h5.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 2,
+          "is_dual_character": true
+        }
+      },
+      {
+        "id": "char_035",
+        "name": "カーミラ &amp;\nメディア",
+        "dialogue": "「フフ、美しいお宝（わたし）に見惚れちゃったのかしら？マスター」「気持ちいい！まるでエーゲ海ね。…あなた日差しは大丈夫なの？」",
+        "region": "chugoku",
+        "area": "ehime",
+        "area_jp": "愛媛",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_thumb_2.webp",
+          "audio_files": [],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 0,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_036",
+        "name": "ニトクリス",
+        "dialogue": "「立派な書庫ですね！ふむふむ、多くの学びを得られそうです！」",
+        "region": "chugoku",
+        "area": "kochi",
+        "area_jp": "高知",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_thumb_1.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/voice_1_w1tp912l.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_main_1.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      },
+      {
+        "id": "char_037",
+        "name": "“山の翁”",
+        "dialogue": "「川の流れ、人の生命。流れ行く先に安らぎがあらんことを」",
+        "region": "chugoku",
+        "area": "kochi",
+        "area_jp": "高知",
+        "resources": {
+          "thumbnail": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_thumb_2.webp",
+          "audio_files": [
+            "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/voice_2_c4dt8qd0.mp3"
+          ],
+          "main_image": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_main_2.webp"
+        },
+        "metadata": {
+          "audio_count": 1,
+          "is_dual_character": false
+        }
+      }
+    ],
+    "resources": {
+      "audio_files": {
+        "count": 38,
+        "items": [
+          {
+            "id": "audio_001",
+            "filename": "voice_1_cn4578ig.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/voice_1_cn4578ig.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "audio_002",
+            "filename": "voice_2_ojcy3mwz.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/voice_2_ojcy3mwz.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "audio_003",
+            "filename": "voice_1_h127fvux.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/voice_1_h127fvux.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "audio_004",
+            "filename": "voice_2_b1eymfcj.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/voice_2_b1eymfcj.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "audio_005",
+            "filename": "voice_1_m6ubjur2.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/voice_1_m6ubjur2.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "audio_006",
+            "filename": "voice_2_7q5nwqwb.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/voice_2_7q5nwqwb.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "audio_007",
+            "filename": "voice_1_wug0qwrd.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/voice_1_wug0qwrd.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "audio_008",
+            "filename": "voice_2_45xbszx0.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/voice_2_45xbszx0.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "audio_009",
+            "filename": "voice_1_i3eqmtxo.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/voice_1_i3eqmtxo.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "audio_010",
+            "filename": "voice_2_kamzawus.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/voice_2_kamzawus.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "audio_011",
+            "filename": "voice_1_766nhabe.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/voice_1_766nhabe.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "audio_012",
+            "filename": "voice_2_poymivji.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/voice_2_poymivji.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "audio_013",
+            "filename": "voice_1_nmxpit3r.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/voice_1_nmxpit3r.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "audio_014",
+            "filename": "voice_2_26vfy0vw.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/voice_2_26vfy0vw.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "audio_015",
+            "filename": "voice_1-1_hc70s27g.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_1-1_hc70s27g.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "audio_016",
+            "filename": "voice_1-2_cb6osldu.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_1-2_cb6osldu.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "audio_017",
+            "filename": "voice_2-1_jyb6h7bh.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_2-1_jyb6h7bh.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "audio_018",
+            "filename": "voice_2-2_ca9sv5ao.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/voice_2-2_ca9sv5ao.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "audio_019",
+            "filename": "voice_1_3swac6uh.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/voice_1_3swac6uh.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "nagano"
+          },
+          {
+            "id": "audio_020",
+            "filename": "voice_2_f5irz2bc.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/voice_2_f5irz2bc.mp3",
+            "type": "audio/mpeg",
+            "region": "kanto",
+            "area": "nagano"
+          },
+          {
+            "id": "audio_021",
+            "filename": "voice_1_2gexboy1.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/voice_1_2gexboy1.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "tottori"
+          },
+          {
+            "id": "audio_022",
+            "filename": "voice_2_gcxb6qon.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/voice_2_gcxb6qon.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "tottori"
+          },
+          {
+            "id": "audio_023",
+            "filename": "voice_1_f45ehjgn.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/voice_1_f45ehjgn.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "shimane"
+          },
+          {
+            "id": "audio_024",
+            "filename": "voice_2_qov2cply.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/voice_2_qov2cply.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "shimane"
+          },
+          {
+            "id": "audio_025",
+            "filename": "voice_1_i32tmydd.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/voice_1_i32tmydd.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "okayama"
+          },
+          {
+            "id": "audio_026",
+            "filename": "voice_2_gkqj6o5x.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/voice_2_gkqj6o5x.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "okayama"
+          },
+          {
+            "id": "audio_027",
+            "filename": "voice_1_lm9c9vy9.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/voice_1_lm9c9vy9.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "hiroshima"
+          },
+          {
+            "id": "audio_028",
+            "filename": "voice_2_6k5o5m2j.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/voice_2_6k5o5m2j.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "hiroshima"
+          },
+          {
+            "id": "audio_029",
+            "filename": "voice_1_rhtta3hj.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/voice_1_rhtta3hj.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "yamaguchi"
+          },
+          {
+            "id": "audio_030",
+            "filename": "voice_2_b9mhwaml.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/voice_2_b9mhwaml.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "yamaguchi"
+          },
+          {
+            "id": "audio_031",
+            "filename": "voice_1_kpaubfw3.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/voice_1_kpaubfw3.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "tokushima"
+          },
+          {
+            "id": "audio_032",
+            "filename": "voice_2_2fr8e62t.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/voice_2_2fr8e62t.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "tokushima"
+          },
+          {
+            "id": "audio_033",
+            "filename": "voice_1_9b1t77n4.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/voice_1_9b1t77n4.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "kagawa"
+          },
+          {
+            "id": "audio_034",
+            "filename": "voice_2_7idwl8gd.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/voice_2_7idwl8gd.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "kagawa"
+          },
+          {
+            "id": "audio_035",
+            "filename": "voice_1-2_e679mt9f.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/voice_1-2_e679mt9f.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "ehime"
+          },
+          {
+            "id": "audio_036",
+            "filename": "voice_1-1_5qnse1h5.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/voice_1-1_5qnse1h5.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "ehime"
+          },
+          {
+            "id": "audio_037",
+            "filename": "voice_1_w1tp912l.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/voice_1_w1tp912l.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "kochi"
+          },
+          {
+            "id": "audio_038",
+            "filename": "voice_2_c4dt8qd0.mp3",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/voice_2_c4dt8qd0.mp3",
+            "type": "audio/mpeg",
+            "region": "chugoku",
+            "area": "kochi"
+          }
+        ]
+      },
+      "visible_images": {
+        "count": 75,
+        "items": [
+          {
+            "id": "img_001",
+            "filename": "ph_main.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/keyvisual/ph_main.webp",
+            "type": "image/webp",
+            "category": "main",
+            "region": "keyvisual",
+            "area": "ph_main.webp"
+          },
+          {
+            "id": "img_002",
+            "filename": "ph_thumb.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/keyvisual/ph_thumb.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "keyvisual",
+            "area": "ph_thumb.webp"
+          },
+          {
+            "id": "img_003",
+            "filename": "ph_thumb.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/keyvisual/ph_thumb.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "keyvisual",
+            "area": "ph_thumb.webp"
+          },
+          {
+            "id": "img_004",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "img_005",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "img_006",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "img_007",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "img_008",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "img_009",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "img_010",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "img_011",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "img_012",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "img_013",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "img_014",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "img_015",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "img_016",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "img_017",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "img_018",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "img_019",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "img_020",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "nagano"
+          },
+          {
+            "id": "img_021",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "nagano"
+          },
+          {
+            "id": "img_022",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "img_023",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "img_024",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "img_025",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "img_026",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "img_027",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "img_028",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "img_029",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "img_030",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "img_031",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "img_032",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "img_033",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "img_034",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "img_035",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "img_036",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "img_037",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "img_038",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "nagano"
+          },
+          {
+            "id": "img_039",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "kanto",
+            "area": "nagano"
+          },
+          {
+            "id": "img_040",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tottori"
+          },
+          {
+            "id": "img_041",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tottori"
+          },
+          {
+            "id": "img_042",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "shimane"
+          },
+          {
+            "id": "img_043",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "shimane"
+          },
+          {
+            "id": "img_044",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "okayama"
+          },
+          {
+            "id": "img_045",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "okayama"
+          },
+          {
+            "id": "img_046",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "hiroshima"
+          },
+          {
+            "id": "img_047",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "hiroshima"
+          },
+          {
+            "id": "img_048",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "yamaguchi"
+          },
+          {
+            "id": "img_049",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "yamaguchi"
+          },
+          {
+            "id": "img_050",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tokushima"
+          },
+          {
+            "id": "img_051",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tokushima"
+          },
+          {
+            "id": "img_052",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kagawa"
+          },
+          {
+            "id": "img_053",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kagawa"
+          },
+          {
+            "id": "img_054",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "ehime"
+          },
+          {
+            "id": "img_055",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "ehime"
+          },
+          {
+            "id": "img_056",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kochi"
+          },
+          {
+            "id": "img_057",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kochi"
+          },
+          {
+            "id": "img_058",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tottori"
+          },
+          {
+            "id": "img_059",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tottori/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tottori"
+          },
+          {
+            "id": "img_060",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "shimane"
+          },
+          {
+            "id": "img_061",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/shimane/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "shimane"
+          },
+          {
+            "id": "img_062",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "okayama"
+          },
+          {
+            "id": "img_063",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/okayama/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "okayama"
+          },
+          {
+            "id": "img_064",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "hiroshima"
+          },
+          {
+            "id": "img_065",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/hiroshima/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "hiroshima"
+          },
+          {
+            "id": "img_066",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "yamaguchi"
+          },
+          {
+            "id": "img_067",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/yamaguchi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "yamaguchi"
+          },
+          {
+            "id": "img_068",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tokushima"
+          },
+          {
+            "id": "img_069",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/tokushima/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "tokushima"
+          },
+          {
+            "id": "img_070",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kagawa"
+          },
+          {
+            "id": "img_071",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kagawa/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kagawa"
+          },
+          {
+            "id": "img_072",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "ehime"
+          },
+          {
+            "id": "img_073",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/ehime/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "ehime"
+          },
+          {
+            "id": "img_074",
+            "filename": "ph_thumb_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_thumb_1.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kochi"
+          },
+          {
+            "id": "img_075",
+            "filename": "ph_thumb_2.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/chugoku/kochi/ph_thumb_2.webp",
+            "type": "image/webp",
+            "category": "thumbnail",
+            "region": "chugoku",
+            "area": "kochi"
+          }
+        ]
+      },
+      "hidden_main_images": {
+        "count": 9,
+        "items": [
+          {
+            "id": "hidden_001",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/ibaraki/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "ibaraki"
+          },
+          {
+            "id": "hidden_002",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tochigi/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "tochigi"
+          },
+          {
+            "id": "hidden_003",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/gunma/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "gunma"
+          },
+          {
+            "id": "hidden_004",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/saitama/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "saitama"
+          },
+          {
+            "id": "hidden_005",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/chiba/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "chiba"
+          },
+          {
+            "id": "hidden_006",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/tokyo/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "tokyo"
+          },
+          {
+            "id": "hidden_007",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/kanagawa/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "kanagawa"
+          },
+          {
+            "id": "hidden_008",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/yamanashi/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "yamanashi"
+          },
+          {
+            "id": "hidden_009",
+            "filename": "ph_main_1.webp",
+            "url": "https://10th.fate-go.jp/assets/img/top/area/kanto/nagano/ph_main_1.webp",
+            "type": "image/webp",
+            "category": "main_hidden",
+            "region": "kanto",
+            "area": "nagano"
+          }
+        ]
+      }
+    },
+    "statistics": {
+      "total_characters": 37,
+      "total_audio_files": 38,
+      "total_visible_images": 75,
+      "total_hidden_images": 9,
+      "regions_count": 2,
+      "areas_count": 18
+    }
+  }
+}
