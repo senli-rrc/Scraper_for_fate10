@@ -191,13 +191,13 @@ def add_hidden_main_images(page):
     kanto_areas = ['ibaraki', 'tochigi', 'gunma', 'saitama', 'chiba', 'tokyo', 'kanagawa', 'yamanashi', 'nagano']
     chugoku_areas = ['tottori', 'shimane', 'okayama', 'hiroshima', 'yamaguchi', 'tokushima', 'kagawa', 'ehime', 'kochi']
     kyushu_areas = ['fukuoka', 'saga', 'nagasaki', 'kumamoto', 'oita', 'miyazaki', 'kagoshima', 'okinawa']
-    
+
     regions = [
         ('kanto', kanto_areas),
         ('chugoku', chugoku_areas),
         ('kyushu', kyushu_areas)
     ]
-    
+
     hidden_images = []
 
     for region, areas in regions:

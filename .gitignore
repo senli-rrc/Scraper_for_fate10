@@ -1,6 +1,8 @@
 /downloaded_audio
 /character_downloads
+/backups
 *.html
 *.json
 *.txt
+*.backup
 

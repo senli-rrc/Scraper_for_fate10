@@ -110,10 +110,10 @@ If entirely new regions are added, update the `add_hidden_main_images()` functio
 def add_hidden_main_images(page):
     # Add new region
     new_region_areas = ['area1', 'area2', 'area3']
-    
+
     regions = [
         ('kanto', kanto_areas),
-        ('chugoku', chugoku_areas), 
+        ('chugoku', chugoku_areas),
         ('kyushu', kyushu_areas),
         ('new_region', new_region_areas)  # Add here
     ]
@@ -131,7 +131,7 @@ def add_hidden_main_images(page):
 
 ### Issue 3: Download Failures
 **Problem:** Resources fail to download
-**Solution:** 
+**Solution:**
 1. Check URL patterns
 2. Verify resource availability
 3. Update URL generation logic

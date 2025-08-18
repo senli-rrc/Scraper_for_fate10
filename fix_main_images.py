@@ -13,10 +13,22 @@ def fix_main_images():
         data = json.load(f)
 
     fixed_count = 0
+    skipped_count = 0
+    checked_count = 0
+
+    print("🔍 Checking all characters for thumbnail/main image mismatches...")
 
     for char in data['data']['characters']:
         thumbnail = char['resources']['thumbnail']
         main_image = char['resources']['main_image']
+
+        # Skip if thumbnail or main_image is None/empty
+        if not thumbnail or not main_image:
+            skipped_count += 1
+            print(f"⏭️  Skipped {char['id']} - {char['name']}: Missing thumbnail or main_image")
+            continue
+
+        checked_count += 1
 
         # Extract thumb number
         thumb_match = re.search(r'ph_thumb_(\d+)\.webp', thumbnail)
@@ -38,7 +50,17 @@ def fix_main_images():
     with open('fate_go_rest_api.json', 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"\n🎉 Fixed {fixed_count} characters!")
+    print(f"\n📊 Summary:")
+    print(f"  ✅ Characters checked: {checked_count}")
+    print(f"  ⏭️  Characters skipped: {skipped_count}")
+    print(f"  🔧 Characters fixed: {fixed_count}")
+    
+    if fixed_count == 0:
+        print(f"\n🎉 All characters already have matching thumbnail/main image numbers!")
+    else:
+        print(f"\n🎉 Fixed {fixed_count} characters!")
+
+    return fixed_count
 
 if __name__ == "__main__":
     fix_main_images()
