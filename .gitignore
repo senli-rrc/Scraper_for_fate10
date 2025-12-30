@@ -1,8 +1,18 @@
-/downloaded_audio
-/character_downloads
-/backups
-*.html
-*.json
-*.txt
+# Python
+env/
+__pycache__/
+*.pyc
+
+# Generated data files
+fate_go_*.json
 *.backup
 
+# Downloaded files
+/character_downloads/
+/downloaded_audio/
+
+# Backup directory
+/backups/
+
+# OS-specific
+.DS_Store

@@ -54,7 +54,7 @@ def fix_main_images():
     print(f"  ✅ Characters checked: {checked_count}")
     print(f"  ⏭️  Characters skipped: {skipped_count}")
     print(f"  🔧 Characters fixed: {fixed_count}")
-    
+
     if fixed_count == 0:
         print(f"\n🎉 All characters already have matching thumbnail/main image numbers!")
     else:

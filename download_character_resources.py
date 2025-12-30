@@ -26,6 +26,10 @@ def check_resource_availability(url):
 
 def download_file(url, filepath):
     """Download a file from URL to filepath"""
+    # Check if file exists and is not empty
+    if os.path.exists(filepath) and os.path.getsize(filepath) > 0:
+        return True
+
     try:
         response = requests.get(url, stream=True, timeout=30)
         response.raise_for_status()
@@ -55,85 +59,122 @@ def create_character_folder(character_data, base_download_dir="character_downloa
     main_image = resources.get('main_image')
     audio_files = resources.get('audio_files', [])
 
+    # If no main_image, try to construct it from thumbnail URL
+    if not main_image and thumbnail:
+        # Replace ph_thumb with ph_main in the thumbnail URL
+        main_image = thumbnail.replace('ph_thumb', 'ph_main')
+
     # Create folder name: id_name_area_jp
-    folder_name = f"{char_id}_{sanitize_filename(char_name)}_{sanitize_filename(area_jp)}"
+    # If area_jp is invalid (like 'ph_thumb.webp'), use only id_name
+    if area_jp and not area_jp.endswith('.webp') and area_jp != 'unknown':
+        folder_name = f"{char_id}_{sanitize_filename(char_name)}_{sanitize_filename(area_jp)}"
+    else:
+        folder_name = f"{char_id}_{sanitize_filename(char_name)}"
     folder_path = os.path.join(base_download_dir, folder_name)
 
     print(f"\n🔍 Processing character: {char_name} ({area_jp})")
+
+    # Define expected file paths
+    main_image_file = os.path.join(folder_path, f"{folder_name}.webp") if main_image else None
+    audio_file_paths = []
+    for i, audio_url in enumerate(audio_files):
+        if len(audio_files) == 1:
+            audio_file_paths.append(os.path.join(folder_path, f"{folder_name}.mp3"))
+        else:
+            audio_file_paths.append(os.path.join(folder_path, f"{folder_name}_{i+1}.mp3"))
+
+    # Check what is missing
+    missing_main_image = main_image and (not os.path.exists(main_image_file) or os.path.getsize(main_image_file) == 0)
+    
+    missing_audio_indices = []
+    for i, path in enumerate(audio_file_paths):
+        if not os.path.exists(path) or os.path.getsize(path) == 0:
+            missing_audio_indices.append(i)
+
+    # Check if dialogue file needs update
+    dialogue_file = os.path.join(folder_path, f"{folder_name}.txt")
+    dialogue_content = f"Character: {char_name}\nArea: {area_jp}\nID: {char_id}\nDialogue: {dialogue}\n"
+    
+    dialogue_needs_update = True
+    if os.path.exists(dialogue_file):
+        try:
+            with open(dialogue_file, 'r', encoding='utf-8') as f:
+                if f.read() == dialogue_content:
+                    dialogue_needs_update = False
+        except:
+            pass
+
+    # If nothing is missing and dialogue is up to date, we can skip availability checks and downloading
+    if not missing_main_image and not missing_audio_indices and not dialogue_needs_update:
+        print(f"  ✅ All files exist and are up to date for {folder_name}")
+        return True
+
     print(f"📁 Folder: {folder_name}")
 
-    # Check availability of all required resources
-    resources_to_check = []
-
+    # Check availability ONLY for missing resources
     # We need at least dialogue
     if not dialogue or dialogue.strip() == '':
         print(f"❌ No dialogue available for {char_name}, skipping...")
         return False
 
-    # Check main image if available
-    if main_image:
-        if check_resource_availability(main_image):
-            resources_to_check.append(('main_image', main_image))
-        else:
+    # Check main image if missing
+    if missing_main_image:
+        if not check_resource_availability(main_image):
             print(f"❌ Main image not available: {main_image}")
             return False
 
-    # Check audio files if available
-    available_audio = []
-    for audio_url in audio_files:
-        if check_resource_availability(audio_url):
-            available_audio.append(audio_url)
-        else:
-            print(f"❌ Audio file not available: {audio_url}")
+    # Check missing audio files
+    for i in missing_audio_indices:
+        if not check_resource_availability(audio_files[i]):
+            print(f"❌ Audio file not available: {audio_files[i]}")
             return False
-
-    # If we have audio files, all must be available
-    if audio_files and len(available_audio) != len(audio_files):
-        print(f"❌ Not all audio files available for {char_name}, skipping...")
-        return False
 
     # Create folder
     try:
         os.makedirs(folder_path, exist_ok=True)
-        print(f"✅ Created folder: {folder_path}")
     except Exception as e:
         print(f"❌ Failed to create folder {folder_path}: {str(e)}")
         return False
 
-    # Download dialogue as .txt file
-    dialogue_file = os.path.join(folder_path, f"{folder_name}.txt")
-    try:
-        with open(dialogue_file, 'w', encoding='utf-8') as f:
-            f.write(f"Character: {char_name}\n")
-            f.write(f"Area: {area_jp}\n")
-            f.write(f"ID: {char_id}\n")
-            f.write(f"Dialogue: {dialogue}\n")
-        print(f"✅ Created dialogue file: {os.path.basename(dialogue_file)}")
-    except Exception as e:
-        print(f"❌ Failed to create dialogue file: {str(e)}")
-        return False
+    # Update dialogue file
+    if dialogue_needs_update:
+        try:
+            with open(dialogue_file, 'w', encoding='utf-8') as f:
+                f.write(dialogue_content)
+            print(f"✅ Created/Updated dialogue file: {os.path.basename(dialogue_file)}")
+        except Exception as e:
+            print(f"❌ Failed to create dialogue file: {str(e)}")
+            return False
+    else:
+        print(f"  ⏭️  Dialogue file up to date")
 
     # Download main image if available
     if main_image:
-        main_image_file = os.path.join(folder_path, f"{folder_name}.webp")
         if download_file(main_image, main_image_file):
-            print(f"✅ Downloaded main image: {os.path.basename(main_image_file)}")
+            if missing_main_image:
+                print(f"✅ Downloaded main image: {os.path.basename(main_image_file)}")
+            else:
+                print(f"  ⏭️  Main image exists: {os.path.basename(main_image_file)}")
         else:
             print(f"❌ Failed to download main image")
             return False
+    else:
+        print(f"  ℹ️  No main image available for this character")
 
     # Download audio files if available
-    for i, audio_url in enumerate(available_audio):
-        if len(available_audio) == 1:
-            audio_file = os.path.join(folder_path, f"{folder_name}.mp3")
-        else:
-            audio_file = os.path.join(folder_path, f"{folder_name}_{i+1}.mp3")
-
-        if download_file(audio_url, audio_file):
-            print(f"✅ Downloaded audio: {os.path.basename(audio_file)}")
+    for i, audio_url in enumerate(audio_files):
+        path = audio_file_paths[i]
+        if download_file(audio_url, path):
+            if i in missing_audio_indices:
+                print(f"✅ Downloaded audio: {os.path.basename(path)}")
+            else:
+                print(f"  ⏭️  Audio file exists: {os.path.basename(path)}")
         else:
             print(f"❌ Failed to download audio file")
             return False
+    
+    if not audio_files:
+        print(f"  ℹ️  No audio files available for this character")
 
     print(f"🎉 Successfully processed {char_name}!")
     return True
@@ -177,16 +218,9 @@ def main():
 
         # Check if character has minimum requirements
         has_dialogue = dialogue and dialogue.strip() != ''
-        has_main_image = resources.get('main_image') is not None
-        has_audio = len(resources.get('audio_files', [])) > 0
 
         if not has_dialogue:
             print(f"\n⏭️  Skipping {char_name}: No dialogue")
-            skipped_characters += 1
-            continue
-
-        if not has_main_image and not has_audio:
-            print(f"\n⏭️  Skipping {char_name}: No main image or audio files")
             skipped_characters += 1
             continue
 

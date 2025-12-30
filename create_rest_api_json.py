@@ -59,6 +59,7 @@ def create_rest_api_json():
                 }
             },
             "data": {
+                "area_mappings": get_all_area_mappings(),
                 "characters": characters_data,
                 "resources": {
                     "audio_files": {
@@ -187,13 +188,17 @@ def extract_characters_with_resources(content):
 
 def add_hidden_main_images(page):
     """添加隐藏的主图资源"""
-    # Define areas by region
+    # Define areas by region based on current website structure
     kanto_areas = ['ibaraki', 'tochigi', 'gunma', 'saitama', 'chiba', 'tokyo', 'kanagawa', 'yamanashi', 'nagano']
+    chubu_areas = ['niigata', 'toyama', 'ishikawa', 'fukui', 'gifu', 'shizuoka', 'aichi']
+    kansai_areas = ['mie', 'shiga', 'kyoto', 'osaka', 'hyogo', 'nara', 'wakayama']
     chugoku_areas = ['tottori', 'shimane', 'okayama', 'hiroshima', 'yamaguchi', 'tokushima', 'kagawa', 'ehime', 'kochi']
     kyushu_areas = ['fukuoka', 'saga', 'nagasaki', 'kumamoto', 'oita', 'miyazaki', 'kagoshima', 'okinawa']
 
     regions = [
         ('kanto', kanto_areas),
+        ('chubu', chubu_areas),
+        ('kansai', kansai_areas),
         ('chugoku', chugoku_areas),
         ('kyushu', kyushu_areas)
     ]
@@ -238,21 +243,35 @@ def extract_area_from_url(url):
             return parts[area_index + 2]
     return None
 
-def get_area_japanese_name(english_name):
-    """英文地区名转日文"""
-    name_map = {
+def get_all_area_mappings():
+    """Get all area name mappings"""
+    return {
         # Kanto region (関東)
         'ibaraki': '茨城', 'tochigi': '栃木', 'gunma': '群馬', 'saitama': '埼玉',
         'chiba': '千葉', 'tokyo': '東京', 'kanagawa': '神奈川', 'yamanashi': '山梨',
         'nagano': '長野',
-        # Chugoku region (中国)
+
+        # Chubu region (中部)
+        'niigata': '新潟', 'toyama': '富山', 'ishikawa': '石川', 'fukui': '福井',
+        'gifu': '岐阜', 'shizuoka': '静岡', 'aichi': '愛知',
+
+        # Kansai region (関西)
+        'mie': '三重', 'shiga': '滋賀', 'kyoto': '京都', 'osaka': '大阪',
+        'hyogo': '兵庫', 'nara': '奈良', 'wakayama': '和歌山',
+
+        # Chugoku region (中国) + Shikoku region (四国)
         'tottori': '鳥取', 'shimane': '島根', 'okayama': '岡山',
         'hiroshima': '広島', 'yamaguchi': '山口', 'tokushima': '徳島', 'kagawa': '香川',
         'ehime': '愛媛', 'kochi': '高知',
+
         # Kyushu region (九州)
         'fukuoka': '福岡', 'saga': '佐賀', 'nagasaki': '長崎', 'kumamoto': '熊本',
         'oita': '大分', 'miyazaki': '宮崎', 'kagoshima': '鹿児島', 'okinawa': '沖縄'
     }
+
+def get_area_japanese_name(english_name):
+    """英文地区名转日文"""
+    name_map = get_all_area_mappings()
     return name_map.get(english_name, english_name)
 
 def main():
